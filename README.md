@@ -25,7 +25,7 @@
 
 ---
 
-Panduan lengkap (termasuk opsi auto-update via Antigravity & panduan Host Exaroton): **[UPDATE_GUIDE.md](UPDATE_GUIDE.md)** | Daftar semua versi: **[Releases](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases)**.
+Panduan lengkap (termasuk opsi auto-update via Antigravity): **[UPDATE_GUIDE.md](UPDATE_GUIDE.md)** | Daftar semua versi: **[Releases](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases)**.
 
 ## Hak Cipta
 All Rights Reserved — Seven Deadly Sins Modpack & Custom Mod.  

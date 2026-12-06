@@ -29,15 +29,6 @@ Client dan server harus memakai versi JAR `The-Seven-Deadly-Sins` yang sama.
 
 ---
 
-## C. Untuk Host Server (Exaroton)
-
-1. Backup world terlebih dahulu.
-2. Hapus file `The-Seven-Deadly-Sins-*.jar` lama di `mods/`, lalu upload **`The-Seven-Deadly-Sins-1.21.1-0.38.0-sprint38-immersion.jar`**.
-3. Timpa 3 file config dari **`config_patch.zip`** ke folder `config/` server (`uncraftingtable76.json`, `Veinminer/settings.json`, `bountiful/bountiful.json`).
-4. Pastikan server memakai **NeoForge `21.1.268`**, lalu restart.
-
----
-
 ## Apa yang Baru di `v0.38.0`
 - **4 Stance per Karakter** (Kohaku, Tsukiko, Naraku), sihir tanpa buku dengan 3D Magic Circle, dan Ultimate Energy.
 - **Server-Side Progression:** stance, ultimate, boss Sin, dan item eksklusif terkunci rapi sesuai Act.
