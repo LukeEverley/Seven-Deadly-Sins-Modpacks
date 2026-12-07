@@ -1,24 +1,24 @@
-# The Seven Deadly Sins — Panduan Install & Update (`v0.44.1`)
+# The Seven Deadly Sins — Panduan Install & Update (`v0.45.0`)
 
 **Syarat Wajib:** Minecraft **`1.21.1`** dengan **NeoForge `21.1.268`**.  
-Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Versi mod berubah, jadi client lama **tidak bisa join** server 0.44.1.
+Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Versi mod berubah, jadi client lama **tidak bisa join** server 0.45.0.
 
 | File | SHA-256 |
 | :--- | :--- |
-| `The-Seven-Deadly-Sins-1.21.1-0.44.1.jar` (63.312.322 byte) | `491BEBA3AC7D971A19CB7229514C0680A117EF0AD240F2B86487F26A99E088CC` |
+| `The-Seven-Deadly-Sins-1.21.1-0.45.0.jar` (63.319.155 byte) | `B937CFCF5DED3758D946F81B0C55E2B0372C769E9F824F8778B8D355DA7F9F1D` |
 
 ---
 
-## A. Sudah Punya Modpack (Update ke `v0.44.1`)
+## A. Sudah Punya Modpack (Update ke `v0.45.0`)
 
 1. **Tutup Minecraft** dulu.
 2. Download 2 file ini:
-   - [**The-Seven-Deadly-Sins-1.21.1-0.44.1.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.1/The-Seven-Deadly-Sins-1.21.1-0.44.1.jar)
-   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.1/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
+   - [**The-Seven-Deadly-Sins-1.21.1-0.45.0.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/The-Seven-Deadly-Sins-1.21.1-0.45.0.jar)
+   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
 3. Buka folder profil Minecraft kamu *(di Modrinth: klik profil → ikon titik tiga → **Open folder**)*.
 4. Masuk ke folder **`mods/`**:
    - **Hapus** file `The-Seven-Deadly-Sins-*.jar` yang lama *(dan `zylob*.jar` bila masih ada)*.
-   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.44.1.jar` ke dalam `mods/`.
+   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.45.0.jar` ke dalam `mods/`.
    - Dari zip, salin 3 mod pembantu ke `mods/` bila belum ada: `travelers_lantern-0.4.11-1.21.1-neoforge.jar`, `Craftable Saddle (1.21.1).jar`, `Craftable Horse Armors (1.21.1).jar`.
 5. Dari zip, ekstrak isi folder **`config/`** ke folder `config/` profil kamu (pilih **Replace / Timpa**). Ini memperbarui config Epic Fight, Bountiful, wizard_samurai, dan beberapa mod lain.
 6. Pastikan di `mods/` hanya ada **1 file** `The-Seven-Deadly-Sins-*.jar`, lalu jalankan game.
@@ -41,7 +41,7 @@ Pakai keybind yang sama dengan host: [**options_preset_share.txt**](https://raw.
 | Peta Xaero | `M` | Ping teman | `P` |
 | Roda spell Iron's | `O` | Lentera | `Insert` |
 
-> Di preset ini Battle Mode ada di tombol `\`, walaupun pesan di game masih menulis `[R]`.
+> Di preset ini Battle Mode ada di tombol `\`.
 
 ---
 
@@ -50,6 +50,27 @@ Pakai keybind yang sama dengan host: [**options_preset_share.txt**](https://raw.
 1. `1_Client_And_Server.zip` **bukan modpack lengkap** (hanya paket patch). Minta salinan profil modpack lengkap dari host dulu.
 2. Impor profil itu: **Minecraft `1.21.1`** dengan **NeoForge `21.1.268`**.
 3. Lalu ikuti bagian **A** di atas.
+
+---
+
+## Apa yang Baru di `v0.45.0` (Wheel Baru & Tampilan Lebih Rapi)
+
+**Stance wheel baru (tahan `R`)**
+- Roda stance di tengah; skill stance ikut stance yang dipilih (`Z`).
+- Panel kanan: pilih **Ultimate** (`X`). Pilihanmu tersimpan dan namanya tampil di bawah bar ULT.
+- Kohaku punya panel **Magic** (`C`) di bawah Ultimate, plus 2 ultimate baru: **Sunfall** dan **Five Seals**.
+- Tsukiko dan Naraku bisa memilih ultimate dari keempat stance-nya.
+- Panel kiri berisi spell dari spell book (kalau dipakai). Panel yang kepanjangan bisa di-scroll.
+
+**Perbaikan**
+- Naraku dan Tsukiko: tiap stance sekarang punya basic attack sendiri.
+- Teks tidak lagi terpotong di tengah kata, quest tracker lebih ringkas, tulisan di game dirapikan.
+- Grimoire tidak lagi melar, halaman depan jadi sampul buku, skill tree muat satu layar, tab STANCES yang dobel dihapus.
+- HUD editor lebih bersih; tekan `H` untuk menyembunyikan panelnya.
+- Storyteller dan Guild Steward memakai model karakter (butuh Yes Steve Model).
+- Pesan Battle Mode sekarang menampilkan tombol milikmu sendiri.
+
+> Sudah lolos build dan tes otomatis, tetapi sebagian besar **belum diuji main**. Kalau ada yang janggal, kirim screenshot.
 
 ---
 
@@ -167,8 +188,8 @@ Copy-paste prompt di bawah ini ke Antigravity di PC pemain:
 Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
 1. Cari profil Modrinth di %APPDATA%\ModrinthApp\profiles\ yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar". Jika ada lebih dari satu profil, tanyakan dulu mana yang dipakai.
 2. Download ke %TEMP%\sds_patch_update\ dua file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.1/The-Seven-Deadly-Sins-1.21.1-0.44.1.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.1/1_Client_And_Server.zip
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/The-Seven-Deadly-Sins-1.21.1-0.45.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/1_Client_And_Server.zip
    lalu ekstrak zip di sana.
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
 4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
