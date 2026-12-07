@@ -1,11 +1,26 @@
-# Cara Update
+# Download & Update (Patch v10)
 
-Versi terbaru: **Update Patch v10**. Minecraft 1.21.1, NeoForge 21.1.268.
-Kamu dan teman-teman harus pakai versi yang sama, kalau tidak, tidak bisa join.
+## 1. Download
 
-## Cara 1: otomatis (Antigravity)
+### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/The-Seven-Deadly-Sins-1.21.1-0.45.0.jar)
+### ⬇️ [Paket pendukung](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/1_Client_And_Server.zip)
 
-Tutup Minecraft, lalu tempel ini ke Antigravity:
+## 2. Pasang
+
+1. **Tutup Minecraft.**
+2. Buka folder profil: di Modrinth, klik profil, titik tiga, **Open folder**.
+3. Di folder `mods`, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu masukkan **Mod utama** yang baru.
+4. Buka **Paket pendukung**: salin folder `config` ke profil (pilih timpa). Mod lain di dalamnya cukup disalin ke `mods` kalau belum punya.
+5. Jalankan game.
+
+Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
+
+---
+
+<details>
+<summary><b>Malas manual? Biar Antigravity yang pasang (klik)</b></summary>
+
+Tutup Minecraft, lalu salin semua teks di bawah ke Antigravity. Keybind host ikut terpasang.
 
 ```text
 Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
@@ -20,14 +35,10 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 6. Pasang keybind: download https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt, salin <Profile>\options.txt menjadi options.txt.backup_keybind, lalu di <Profile>\options.txt ganti HANYA baris yang diawali "key_" dengan baris bernama sama dari file itu, dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Jika options.txt belum ada, jalankan game sekali lalu ulangi langkah ini.
 ```
 
-## Cara 2: manual
+</details>
 
-1. Download [mod terbaru](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/The-Seven-Deadly-Sins-1.21.1-0.45.0.jar) dan [paket pendukung](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.0/1_Client_And_Server.zip).
-2. Buka folder profil (Modrinth: klik profil, titik tiga, **Open folder**).
-3. Di `mods`, hapus `The-Seven-Deadly-Sins` yang lama lalu masukkan yang baru. Salin juga mod dari paket pendukung kalau belum punya.
-4. Salin folder `config` dari paket pendukung ke profil, pilih timpa.
-
-## Tombol penting
+<details>
+<summary><b>Tombol penting (klik)</b></summary>
 
 | Aksi | Tombol |
 | :--- | :--- |
@@ -38,10 +49,11 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 | Grimoire / Menu | `G` / `K` |
 | Tandai tujuan | `N` di peta, `Tab+N` di dunia |
 
-Mau keybind sama persis? Langkah 6 di Cara 1 sudah memasangnya, atau ambil manual dari [sini](https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt).
+</details>
 
-## Baru pertama kali main?
+<details>
+<summary><b>Baru pertama kali main (klik)</b></summary>
 
-Minta salinan profil modpack lengkap dari host dulu, baru ikuti langkah di atas.
+Minta salinan profil modpack lengkap dari host (Minecraft 1.21.1, NeoForge 21.1.268), lalu ikuti langkah di atas.
 
-Isi tiap update ada di halaman [Releases](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases).
+</details>
