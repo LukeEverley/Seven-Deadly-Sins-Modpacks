@@ -1,24 +1,24 @@
-# The Seven Deadly Sins — Panduan Install & Update (`v0.41.0`)
+# The Seven Deadly Sins — Panduan Install & Update (`v0.42.0`)
 
 **Syarat Wajib:** Minecraft **`1.21.1`** dengan **NeoForge `21.1.268`**.  
-Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Ada entitas dan senjata baru, jadi client lama **tidak bisa join** server 0.41.0.
+Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Ada entitas dan senjata baru, jadi client lama **tidak bisa join** server 0.42.0.
 
 | File | SHA-256 |
 | :--- | :--- |
-| `The-Seven-Deadly-Sins-1.21.1-0.41.0.jar` (63.084.080 byte) | `D0328E7F22899EE32DB8CA980BCC97EAC22F5ED25419C17DDBF8860D783471D3` |
+| `The-Seven-Deadly-Sins-1.21.1-0.42.0.jar` (63.170.322 byte) | `52DC7048855DD5CA7EC7FE28A8D6B3822D3745186112CD82CE6302CCDB0C0914` |
 
 ---
 
-## A. Sudah Punya Modpack (Update ke `v0.41.0`)
+## A. Sudah Punya Modpack (Update ke `v0.42.0`)
 
 1. **Tutup Minecraft** dulu.
 2. Download 2 file ini:
-   - [**The-Seven-Deadly-Sins-1.21.1-0.41.0.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.41.0/The-Seven-Deadly-Sins-1.21.1-0.41.0.jar)
-   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.41.0/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
+   - [**The-Seven-Deadly-Sins-1.21.1-0.42.0.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.0/The-Seven-Deadly-Sins-1.21.1-0.42.0.jar)
+   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.0/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
 3. Buka folder profil Minecraft kamu *(di Modrinth: klik profil → ikon titik tiga → **Open folder**)*.
 4. Masuk ke folder **`mods/`**:
    - **Hapus** file `The-Seven-Deadly-Sins-*.jar` yang lama *(dan `zylob*.jar` bila masih ada)*.
-   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.41.0.jar` ke dalam `mods/`.
+   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.42.0.jar` ke dalam `mods/`.
    - Dari zip, salin 3 mod pembantu ke `mods/` bila belum ada: `travelers_lantern-0.4.11-1.21.1-neoforge.jar`, `Craftable Saddle (1.21.1).jar`, `Craftable Horse Armors (1.21.1).jar`.
 5. Dari zip, ekstrak isi folder **`config/`** ke folder `config/` profil kamu (pilih **Replace / Timpa**). Ini memperbarui config Epic Fight, Bountiful, wizard_samurai, dan beberapa mod lain.
 6. Pastikan di `mods/` hanya ada **1 file** `The-Seven-Deadly-Sins-*.jar`, lalu jalankan game.
@@ -35,21 +35,33 @@ Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Ada entit
 
 ---
 
-## Apa yang Baru di `v0.41.0` (sejak `v0.39.0`)
-- **Kampanye Act I sampai III:** 12 bab, 115 misi, adegan sinematik dalam game (tahan SPASI untuk melewati), dan boss klimaks lewat Guild Steward (sneak + klik kanan).
-  - **Act I** (Bab I-IV, 48 misi) ditutup epilog dua duel yang tidak selesai: **Hirara** lalu **Oni**. Act II baru terbuka setelah misi ke-14 Bab IV.
-  - **Act II** (Bab V-VIII, 44 misi). Act III baru terbuka setelah **Envy** tumbang.
-  - **Act III** (Bab IX-XII, 23 misi): dungeon Cataclysm, kutukan taktis, gauntlet, pengepungan, dan pertarungan terakhir.
-  - Wither, Warden, Elder Guardian, Ender Dragon, Dark Doppelganger liar, dan boss Cataclysm hanyalah **Gatekeeper**: membunuhnya tidak membuka Act.
-- **Hirara dan Oni sebagai sekutu AI** setelah duel masing-masing, dengan senjata sendiri (dua kipas maple dan kabut, serta odachi merah) dan model YSM yang dikirim server saat join.
-- **Visual item 64x64:** semua senjata signature dan item SDS digambar ulang.
-- **Anti-Vanilla Mode:** pukulan biasa di luar Battle Mode Epic Fight **tidak melukai** musuh. Tekan `R` (default) untuk masuk Battle Mode.
-- **Boss gaya Sekiro:** 2 fase di Act I-II, 3 fase di Act III, mix-up Blue ke Red, feint, anti-spam, jendela Exposed untuk membalas. Pemain ber-HP penuh tidak bisa mati dari satu pukulan boss.
-- **Satu skill tree, di Grimoire:** 3 cabang, mata uang Mastery Seal. Skill tree luar (Battleborn, Infernal Might, Dodge/Parry Reward, WOM Acrobat dan Prodigy, Awaken) ditutup.
-- **4 kategori loot:** Mastery Seal, bahan forging, 8 relic aktif, dan consumable ritual.
-- **3 mod pembantu:** Traveler's Lantern, Craftable Saddle, Craftable Horse Armors.
+## Apa yang Baru di `v0.42.0` (sejak `v0.41.0`)
 
-> Banyak isi baru ini belum diuji main penuh. Kalau ada bug, catat bab dan nomor misinya.
+**Perbaikan penting**
+- **Progres tidak terhapus lagi saat server restart.** Di 0.41.0, stop server bisa menghapus quest, Mastery Seal, skill, dan Act.
+- `/sds doctor` melaporkan apakah kaitan ke Epic Fight, YSM, Iron's Spells, PlayerRevive, dan Serene Seasons berjalan.
+
+**Duel**
+- Hirara, Oni, dan boss Sin punya jurus bernama: ancang-ancang dulu, damage mendarat saat tebasan kena.
+- **Glint ketiga (kuning): sapuan rendah, hanya bisa dilompati.**
+- Co-op: Perfect Parry Naraku menarik boss 5 detik. Pada boss yang posture-nya pecah, Naraku menahan, Tsukiko menandai, Kohaku mengeksekusi.
+- Menumpuk blok atau kabur ke tempat tinggi tidak lagi aman di duel Hirara dan Oni.
+- HUD duel ringkas: dua bar posture dan penanda glint. Arena diberi cincin sementara, dan deathblow boss punya jeda kamera serta satu suara baja.
+
+**Cerita**
+- Obrolan api unggun dengan Hirara di Act II memberi sebuah kenang-kenangan yang terbawa sampai akhir.
+- Setelah perang usai muncul sebuah makam maple dengan Oni di sampingnya.
+- Co-op: semua pemain di dekat jenderal kamp ikut memilih Spare atau Execute.
+- **Boss Memories:** di Grimoire tab CHRONICLES, lawan lagi Sin yang sudah kamu kalahkan. Tidak memberi loot, Seal, atau progres.
+
+**Ekonomi dan skill**
+- **Tree Technique Point dihapus.** Semua poin (terpakai atau belum) kembali otomatis sebagai Mastery Seal (2 Seal per poin) saat login pertama.
+- Charged Heavy terbuka sejak awal; Flurry dari Mastery Lv.2 dan Grandmaster dari Lv.3 (karakter tanpa kit mengikuti Act). Standoff Streak sekarang node di tab SKILLS.
+- **Mastery Lv.3 punya dua pilihan yang saling menutup:** Edge (lonjakan damage) atau Stillness (cooldown lebih pendek, Resolve kembali). Tidak bisa diganti, pilih dengan hati-hati.
+- Anti-farm: jenis musuh yang sama membayar penuh 5 kali per hari game, lalu berkurang, dan nol setelah 20.
+- Bonus Seal untuk **kill pertama** tiap jenis musuh dan untuk menang **tanpa terkena** (pukulan terakhir harus jarak dekat).
+
+> Isi 0.42.0 sudah lolos build dan tes otomatis, tetapi **belum diuji main**. Kalau ada bug, catat bab dan nomor misinya.
 
 ---
 
@@ -62,8 +74,8 @@ Copy-paste prompt di bawah ini ke Antigravity di PC pemain:
 Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
 1. Cari profil Modrinth di %APPDATA%\ModrinthApp\profiles\ yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar". Jika ada lebih dari satu profil, tanyakan dulu mana yang dipakai.
 2. Download ke %TEMP%\sds_patch_update\ dua file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.41.0/The-Seven-Deadly-Sins-1.21.1-0.41.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.41.0/1_Client_And_Server.zip
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.0/The-Seven-Deadly-Sins-1.21.1-0.42.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.0/1_Client_And_Server.zip
    lalu ekstrak zip di sana.
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
 4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
