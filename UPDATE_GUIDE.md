@@ -27,6 +27,24 @@ Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Versi mod
 
 ---
 
+## Keybind Seragam (Opsional, Disarankan)
+
+Pakai keybind yang sama dengan host: [**options_preset_share.txt**](https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt). **Tutup Minecraft** dulu, simpan cadangan `options.txt`, lalu ganti **hanya baris yang diawali `key_`** dengan baris dari file itu. Jangan menimpa seluruh `options.txt`, supaya grafik dan suara kamu tidak berubah. Langkah ini sudah termasuk di opsi Antigravity di bawah.
+
+| Aksi | Tombol | Aksi | Tombol |
+| :--- | :--- | :--- | :--- |
+| Battle Mode (Epic Fight) | `\` | Roda stance | `R` |
+| Skill stance / Ultimate | `Z` / `X` | Cast Arcane / ganti | `C` / `Right Ctrl` |
+| Dodge | `Left Alt` | Sneak | `Tab` |
+| Grimoire / Menu SDS | `G` / `K` | Guiding Wind / tandai | `N` / `Tab+N` |
+| Heal Resolve | `H` | Meditasi | `J` |
+| Peta Xaero | `M` | Ping teman | `P` |
+| Roda spell Iron's | `O` | Lentera | `Insert` |
+
+> Di preset ini Battle Mode ada di tombol `\`, walaupun pesan di game masih menulis `[R]`.
+
+---
+
 ## B. Pemain Baru (Install dari Awal)
 
 1. `1_Client_And_Server.zip` **bukan modpack lengkap** (hanya paket patch). Minta salinan profil modpack lengkap dari host dulu.
@@ -48,7 +66,7 @@ Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Versi mod
 
 **Tanda tujuan bareng teman** (pakai tombol Guiding Wind, `N`)
 - Di peta dunia Xaero: `N` di atas titik tujuan untuk menandai, `Shift+N` untuk menghapus.
-- Di dunia: `Shift+N` ke arah blok untuk menandai, `Shift+N` ke langit untuk menghapus.
+- Di dunia: `Sneak+N` ke arah blok untuk menandai, `Sneak+N` ke langit untuk menghapus.
 - Pilar cahaya emas (milikmu) atau biru muda (teman). Guiding Wind ikut mengarah ke tandamu.
 - Satu tanda per pemain, hilang saat sampai, keluar server, atau server restart.
 
@@ -155,6 +173,7 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
 4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
 5. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
+6. Pasang keybind: pastikan Minecraft tertutup, download https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt, salin <Profile>\options.txt menjadi options.txt.backup_keybind, lalu di <Profile>\options.txt ganti HANYA baris yang diawali "key_" dengan baris bernama sama dari file itu, dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain (grafik, suara, bahasa). Jika options.txt belum ada, jalankan game sekali lalu ulangi langkah ini.
 ```
 
 </details>
