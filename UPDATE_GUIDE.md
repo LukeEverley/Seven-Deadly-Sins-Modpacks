@@ -1,24 +1,24 @@
-# The Seven Deadly Sins — Panduan Install & Update (`v0.43.0`)
+# The Seven Deadly Sins — Panduan Install & Update (`v0.44.0`)
 
 **Syarat Wajib:** Minecraft **`1.21.1`** dengan **NeoForge `21.1.268`**.  
-Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Versi mod berubah, jadi client lama **tidak bisa join** server 0.43.0.
+Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Versi mod berubah, jadi client lama **tidak bisa join** server 0.44.0.
 
 | File | SHA-256 |
 | :--- | :--- |
-| `The-Seven-Deadly-Sins-1.21.1-0.43.0.jar` (63.294.708 byte) | `79975AD2ECEB9BC47E3D1DDD2B92689878D0D25716B64374893C0781DCA3A8ED` |
+| `The-Seven-Deadly-Sins-1.21.1-0.44.0.jar` (63.311.550 byte) | `F436049CDDEF3563ADA2DF0D8D125A55DE6FFB4C89E7843BD70CD5672756A54B` |
 
 ---
 
-## A. Sudah Punya Modpack (Update ke `v0.43.0`)
+## A. Sudah Punya Modpack (Update ke `v0.44.0`)
 
 1. **Tutup Minecraft** dulu.
 2. Download 2 file ini:
-   - [**The-Seven-Deadly-Sins-1.21.1-0.43.0.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.43.0/The-Seven-Deadly-Sins-1.21.1-0.43.0.jar)
-   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.43.0/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
+   - [**The-Seven-Deadly-Sins-1.21.1-0.44.0.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.0/The-Seven-Deadly-Sins-1.21.1-0.44.0.jar)
+   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.0/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
 3. Buka folder profil Minecraft kamu *(di Modrinth: klik profil → ikon titik tiga → **Open folder**)*.
 4. Masuk ke folder **`mods/`**:
    - **Hapus** file `The-Seven-Deadly-Sins-*.jar` yang lama *(dan `zylob*.jar` bila masih ada)*.
-   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.43.0.jar` ke dalam `mods/`.
+   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.44.0.jar` ke dalam `mods/`.
    - Dari zip, salin 3 mod pembantu ke `mods/` bila belum ada: `travelers_lantern-0.4.11-1.21.1-neoforge.jar`, `Craftable Saddle (1.21.1).jar`, `Craftable Horse Armors (1.21.1).jar`.
 5. Dari zip, ekstrak isi folder **`config/`** ke folder `config/` profil kamu (pilih **Replace / Timpa**). Ini memperbarui config Epic Fight, Bountiful, wizard_samurai, dan beberapa mod lain.
 6. Pastikan di `mods/` hanya ada **1 file** `The-Seven-Deadly-Sins-*.jar`, lalu jalankan game.
@@ -32,6 +32,25 @@ Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Versi mod
 1. `1_Client_And_Server.zip` **bukan modpack lengkap** (hanya paket patch). Minta salinan profil modpack lengkap dari host dulu.
 2. Impor profil itu: **Minecraft `1.21.1`** dengan **NeoForge `21.1.268`**.
 3. Lalu ikuti bagian **A** di atas.
+
+---
+
+## Apa yang Baru di `v0.44.0` (Tanda Tujuan, Satu Skill Tree)
+
+**Tanda tujuan bareng teman** (pakai tombol Guiding Wind, `N`)
+- Di peta dunia Xaero: `N` di atas titik tujuan untuk menandai, `Shift+N` untuk menghapus.
+- Di dunia: `Shift+N` ke arah blok untuk menandai, `Shift+N` ke langit untuk menghapus.
+- Pilar cahaya emas (milikmu) atau biru muda (teman). Guiding Wind ikut mengarah ke tandamu.
+- Satu tanda per pemain, hilang saat sampai, keluar server, atau server restart.
+
+**Skill & jurus**
+- **Skill tree hanya ada di Grimoire.** Layar skill Epic Fight dan skill book membuka tab SKILLS. Hadiah bounty skill book dan ability stone dihapus.
+- Tab TECHNIQUES jadi **daftar jurus**: pilih stance, dan untuk Kohaku pilih Arcane Art (termasuk Phoenix, Thousand Blades, Dimension Cut).
+- Tombol ganti Arcane pindah ke **Right Ctrl** (`[` bentrok dengan Xaero).
+
+**Senjata:** bilah katana, wakizashi, odachi, dan dagger ditebalkan supaya tidak tampak seperti garis saat gelap.
+
+> Perubahan ini sudah lolos build dan tes otomatis, tetapi **belum diuji main**.
 
 ---
 
@@ -121,8 +140,8 @@ Copy-paste prompt di bawah ini ke Antigravity di PC pemain:
 Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
 1. Cari profil Modrinth di %APPDATA%\ModrinthApp\profiles\ yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar". Jika ada lebih dari satu profil, tanyakan dulu mana yang dipakai.
 2. Download ke %TEMP%\sds_patch_update\ dua file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.43.0/The-Seven-Deadly-Sins-1.21.1-0.43.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.43.0/1_Client_And_Server.zip
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.0/The-Seven-Deadly-Sins-1.21.1-0.44.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.44.0/1_Client_And_Server.zip
    lalu ekstrak zip di sana.
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
 4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
