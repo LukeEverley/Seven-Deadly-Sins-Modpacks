@@ -1,24 +1,24 @@
-# The Seven Deadly Sins — Panduan Install & Update (`v0.42.2`)
+# The Seven Deadly Sins — Panduan Install & Update (`v0.42.3`)
 
 **Syarat Wajib:** Minecraft **`1.21.1`** dengan **NeoForge `21.1.268`**.  
-Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Ada entitas dan senjata baru, jadi client lama **tidak bisa join** server 0.42.2.
+Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Ada entitas dan senjata baru, jadi client lama **tidak bisa join** server 0.42.3.
 
 | File | SHA-256 |
 | :--- | :--- |
-| `The-Seven-Deadly-Sins-1.21.1-0.42.2.jar` (63.194.417 byte) | `887F78E313DEB26299CE16505F55B6A325440AED30A0D6E5BE646808004306D0` |
+| `The-Seven-Deadly-Sins-1.21.1-0.42.3.jar` (63.196.882 byte) | `F16CD887C72DDFC0B9289BFE8382C5E1E57026C510DEF99F54644A4093614A54` |
 
 ---
 
-## A. Sudah Punya Modpack (Update ke `v0.42.2`)
+## A. Sudah Punya Modpack (Update ke `v0.42.3`)
 
 1. **Tutup Minecraft** dulu.
 2. Download 2 file ini:
-   - [**The-Seven-Deadly-Sins-1.21.1-0.42.2.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.2/The-Seven-Deadly-Sins-1.21.1-0.42.2.jar)
-   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.2/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
+   - [**The-Seven-Deadly-Sins-1.21.1-0.42.3.jar**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.3/The-Seven-Deadly-Sins-1.21.1-0.42.3.jar)
+   - [**1_Client_And_Server.zip**](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.3/1_Client_And_Server.zip) (berisi 3 mod pembantu dan folder `config/`)
 3. Buka folder profil Minecraft kamu *(di Modrinth: klik profil → ikon titik tiga → **Open folder**)*.
 4. Masuk ke folder **`mods/`**:
    - **Hapus** file `The-Seven-Deadly-Sins-*.jar` yang lama *(dan `zylob*.jar` bila masih ada)*.
-   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.42.2.jar` ke dalam `mods/`.
+   - **Salin** `The-Seven-Deadly-Sins-1.21.1-0.42.3.jar` ke dalam `mods/`.
    - Dari zip, salin 3 mod pembantu ke `mods/` bila belum ada: `travelers_lantern-0.4.11-1.21.1-neoforge.jar`, `Craftable Saddle (1.21.1).jar`, `Craftable Horse Armors (1.21.1).jar`.
 5. Dari zip, ekstrak isi folder **`config/`** ke folder `config/` profil kamu (pilih **Replace / Timpa**). Ini memperbarui config Epic Fight, Bountiful, wizard_samurai, dan beberapa mod lain.
 6. Pastikan di `mods/` hanya ada **1 file** `The-Seven-Deadly-Sins-*.jar`, lalu jalankan game.
@@ -35,6 +35,18 @@ Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Ada entit
 
 ---
 
+## Apa yang Baru di `v0.42.3` (Perbaikan Musuh Adaptif)
+- **Gelombang ke backline sekarang benar-benar berfungsi.** Di 0.42.1 dan 0.42.2 gelombang itu langsung hilang dan tidak melukai.
+  - Teman yang menghadang: parry tepat waktu memberi hadiah Perfect Parry; menahan guard saja hanya menahan gelombang dan menambah guard posture.
+- **Anti-spam di co-op:** dua pemain yang memukul bergantian tidak lagi mematikan auto-block dan Red Retaliation.
+- **Heal jenderal:** sekarang 3 detik. Untuk menggagalkannya perlu **minimal 3 pukulan dan 45% posture**. Gagal heal hanya membuatnya tersentak, tanpa bonus damage.
+- **Sin yang berkata "closes the distance!" punya jurus baru, Ravening Lunge** (glint biru, bisa di-parry).
+- **Bawahan yang di-parry** menahan serangan 1 detik tanpa mundur, jadi riposte kamu kena.
+
+> Perbaikan ini sudah lolos build dan tes otomatis, tetapi **belum diuji main**.
+
+---
+
 ## Apa yang Baru di `v0.42.2` (Hotfix Join Server)
 - **Fix *Internal server error* saat join server:** Memperbaiki `NullPointerException` di `BountifulCompletionWatcher` ketika membaca stat custom `bountiful:bounties_done` dari registry Minecraft 1.21.1.
 
@@ -43,9 +55,9 @@ Client dan server harus memakai JAR `The-Seven-Deadly-Sins` yang sama. Ada entit
 ## Apa yang Baru di `v0.42.1` (sejak `v0.42.0`)
 
 **4-Tier Adaptive Enemy AI & Perbaikan Anti-Spam**
-- **Tier 1 (Bawahan):** Tidak lagi bocor auto-block; mundur 1 detik setelah kena Perfect Parry tanpa langsung merebut ulang Attack Token.
+- **Tier 1 (Bawahan):** Tidak lagi bocor auto-block; menahan serangan 1 detik setelah kena Perfect Parry tanpa langsung merebut ulang Attack Token.
 - **Tier 2 (Captain/Elite):** Auto-block spam + 1× *tactical backstep* di bawah 30% HP (pulih 15% posture, cek tepi jurang).
-- **Tier 3 (General/Mini-Boss):** 1× **Heal Taktis 2,5 detik** di bawah 40% HP (+18% HP) yang bisa digagalkan dengan ≥20% posture damage untuk memicu *short stagger* 1,5 detik.
+- **Tier 3 (General/Mini-Boss):** 1× **Heal Taktis 3 detik** di bawah 40% HP (+18% HP) yang bisa digagalkan dengan 3 pukulan dan 45% posture, memicu sentakan 1,5 detik.
 - **Tier 4 (Sin Boss, Hirara & Oni):** Adaptasi 12 detik yang terlihat jelas (+ aura & callout) dari pola *Blue Glint* (mengecualikan Tsukiko, beku selama Naraku Aggro Pull), plus **gelombang jarak jauh pelan ke backline** yang bisa di-intercept & di-Parry Naraku untuk langsung memicu Aggro Pull 5 detik (atau di-Dodge Tsukiko).
 - **Perbaikan bug spam counter:** Counter boss *Red Retaliation* kini terpisah per penyerang dari auto-block sehingga selalu menyala dengan adil di co-op.
 
@@ -90,8 +102,8 @@ Copy-paste prompt di bawah ini ke Antigravity di PC pemain:
 Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
 1. Cari profil Modrinth di %APPDATA%\ModrinthApp\profiles\ yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar". Jika ada lebih dari satu profil, tanyakan dulu mana yang dipakai.
 2. Download ke %TEMP%\sds_patch_update\ dua file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.0/The-Seven-Deadly-Sins-1.21.1-0.42.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.0/1_Client_And_Server.zip
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.3/The-Seven-Deadly-Sins-1.21.1-0.42.3.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.42.3/1_Client_And_Server.zip
    lalu ekstrak zip di sana.
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
 4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
