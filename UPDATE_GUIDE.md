@@ -54,6 +54,6 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 <details>
 <summary><b>Baru pertama kali main (klik)</b></summary>
 
-Minta salinan profil modpack lengkap dari host (Minecraft 1.21.1, NeoForge 21.1.268), lalu ikuti langkah di atas.
+Jangan ikuti langkah di atas. Pakai [Release 1: Modpack Lengkap](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1), pilih paket Low PC atau High PC.
 
 </details>
