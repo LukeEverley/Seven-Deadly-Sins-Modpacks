@@ -8,7 +8,10 @@
 ## 2. Pasang
 
 1. **Tutup Minecraft.**
-2. Buka folder profil: di Modrinth, klik profil, titik tiga, **Open folder**.
+2. Buka folder profil:
+   - **Modrinth:** klik profil, titik tiga, **Open folder**.
+   - **CurseForge:** klik profil, titik tiga, **Open Folder**.
+   - **TLauncher:** buka `%APPDATA%\.minecraft` (atau `%APPDATA%\.minecraft\versions\<nama-profil>` kalau opsi folder terpisah aktif).
 3. Di folder `mods`, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu masukkan **Mod utama** yang baru.
 4. Buka **Paket pendukung**: salin folder `config` ke profil (pilih timpa). Mod lain di dalamnya cukup disalin ke `mods` kalau belum punya.
 5. Jalankan game.
@@ -24,7 +27,11 @@ Tutup Minecraft, lalu salin semua teks di bawah ke Antigravity. Keybind host iku
 
 ```text
 Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
-1. Cari profil Modrinth di %APPDATA%\ModrinthApp\profiles\ yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar". Jika ada lebih dari satu profil, tanyakan dulu mana yang dipakai.
+1. Cari folder profil Minecraft yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar" di lokasi ini:
+   - Modrinth: %APPDATA%\ModrinthApp\profiles\*
+   - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
+   - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
+   Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
 2. Download ke %TEMP%\sds_patch_update\ dua file ini:
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.1/The-Seven-Deadly-Sins-1.21.1-0.45.1.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.45.1/1_Client_And_Server.zip
@@ -54,6 +61,32 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 <details>
 <summary><b>Baru pertama kali main (klik)</b></summary>
 
-Jangan ikuti langkah di atas. Pakai [Release 1: Modpack Lengkap](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1), pilih paket Low PC atau High PC.
+Jangan ikuti langkah update di atas dulu.
+
+### Pakai Modrinth
+Buka [Release 1: Modpack Lengkap](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1), pilih paket Low PC atau High PC, impor `.mrpack`, lalu jalankan `SDS-Lengkapi-Mod.bat`.
+
+### Pakai TLauncher (atau launcher manual)
+1. Siapkan versi **NeoForge 1.21.1** (versi `21.1.268` disarankan; aktifkan opsi *folder terpisah per versi* supaya tidak bentrok dengan mod lain, dan atur RAM minimal 6 GB). Kalau NeoForge bawaan TLauncher terlalu lama dan gagal memuat mod, pasang NeoForge `21.1.268` lewat installer resmi NeoForge ke `%APPDATA%\.minecraft`, lalu pilih versinya di TLauncher.
+2. Tutup Minecraft, lalu salin semua teks di bawah ke **Antigravity**:
+
+```text
+Pasang baru modpack Seven Deadly Sins untuk TLauncher / folder manual dengan langkah ini, jangan menyentuh profil atau file lain:
+1. Cek folder profil di %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\* (khususnya versi NeoForge 1.21.1), lalu tanyakan dulu ke saya:
+   - Folder profil mana yang mau dipakai sebagai <Profile>
+   - Pilih paket Low PC (tanpa shader/efek berat) atau High PC (lengkap dengan shader)
+2. Setelah saya jawab, download ke %TEMP%\sds_fresh_install\ dua file dari Release 1:
+   - Paket pilihan:
+     - Low PC: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-Low-PC.mrpack
+     - High PC: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-High-PC.mrpack
+   - Pelengkap CurseForge: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-Lengkapi-Mod.bat
+3. Ekstrak file .mrpack (format ZIP) ke %TEMP%\sds_fresh_install\pack\:
+   - Salin seluruh isi overrides\config\ ke <Profile>\config\ (timpa jika sudah ada).
+   - Untuk overrides\options.txt: jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, backup dulu ke options.txt.backup_sds lalu ganti/tambahkan hanya baris "key_" dari overrides\options.txt.
+   - Baca modrinth.index.json, lalu untuk setiap entri di files[] yang env.client bukan "unsupported", download dari downloads[0] ke <Profile>\<path> (buat folder induk otomatis). Lewati file yang sudah ada dengan SHA-1 cocok; cek SHA-1 setiap file yang diunduh.
+4. Set environment variable SDS_PROFILE=<Profile> lalu jalankan SDS-Lengkapi-Mod.bat (kirim Enter ke stdin agar tidak berhenti di pause) supaya sisa mod CurseForge terunduh otomatis ke <Profile>\mods\.
+5. Cek apakah <Profile>\mods\cdmoveset-2.0-neoforge1.21.1.jar sudah ada. Jika belum, tampilkan link https://www.curseforge.com/minecraft/mc-mods/epic-fight-resurrection-fork/files/7927181 dan buka folder <Profile>\mods\ agar saya tinggal klik Download dan taruh 1 file itu ke sana.
+6. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.45.1.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
+```
 
 </details>
