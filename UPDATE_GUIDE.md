@@ -18,6 +18,12 @@
 
 Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
 
+## 3. Resource pack (untuk server kita)
+
+1. Unduh dari [halaman resmi Shioh Shogunate](https://www.planetminecraft.com/project/shioh-shogunate-a-japanese-inspired-map-wip/) (karya Qwik_Sand), atau minta file-nya langsung ke host.
+2. Taruh **Shioh Shogunate Texture Pack** (folder atau zip) di folder `resourcepacks` pada profil.
+3. Di game: **Options**, **Resource Packs**, aktifkan.
+
 ---
 
 <details>
