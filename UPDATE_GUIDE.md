@@ -1,9 +1,9 @@
-# Download & Update (Patch v12)
+# Download & Update (Patch v13)
 
 ## 1. Download
 
-### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.49.0/The-Seven-Deadly-Sins-1.21.1-0.49.0.jar)
-### ⬇️ [Paket pendukung](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.49.0/1_Client_And_Server.zip)
+### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/The-Seven-Deadly-Sins-1.21.1-0.50.0.jar)
+### ⬇️ [Paket pendukung](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/1_Client_And_Server.zip)
 
 ## 2. Pasang
 
@@ -33,8 +33,8 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
 2. Download ke %TEMP%\sds_patch_update\ dua file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.49.0/The-Seven-Deadly-Sins-1.21.1-0.49.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.49.0/1_Client_And_Server.zip
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/The-Seven-Deadly-Sins-1.21.1-0.50.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/1_Client_And_Server.zip
    lalu ekstrak zip di sana.
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
 4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
