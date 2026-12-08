@@ -1,9 +1,9 @@
-# Download & Update (Patch v13)
+# Download & Update (Patch v14)
 
 ## 1. Download
 
-### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/The-Seven-Deadly-Sins-1.21.1-0.50.0.jar)
-### ⬇️ [Paket pendukung](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/1_Client_And_Server.zip)
+### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.51.0/The-Seven-Deadly-Sins-1.21.1-0.51.0.jar)
+### ⬇️ [Paket pendukung](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.51.0/1_Client_And_Server.zip)
 
 ## 2. Pasang
 
@@ -20,8 +20,8 @@ Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
 
 ## 3. Resource pack (untuk server kita)
 
-1. Unduh dari [halaman resmi Shioh Shogunate](https://www.planetminecraft.com/project/shioh-shogunate-a-japanese-inspired-map-wip/) (karya Qwik_Sand), atau minta file-nya langsung ke host.
-2. Taruh **Shioh Shogunate Texture Pack** (folder atau zip) di folder `resourcepacks` pada profil.
+1. Minta **`Shioh Shogunate SDS.zip`** ke host. Ini salinan yang aman untuk shader dari pack [Shioh Shogunate](https://www.planetminecraft.com/project/shioh-shogunate-a-japanese-inspired-map-wip/) karya Qwik_Sand.
+2. Taruh di folder `resourcepacks` pada profil. Kalau masih ada pack Shioh versi lama, matikan.
 3. Di game: **Options**, **Resource Packs**, aktifkan.
 
 ---
@@ -39,8 +39,8 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
 2. Download ke %TEMP%\sds_patch_update\ dua file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/The-Seven-Deadly-Sins-1.21.1-0.50.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.50.0/1_Client_And_Server.zip
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.51.0/The-Seven-Deadly-Sins-1.21.1-0.51.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.51.0/1_Client_And_Server.zip
    lalu ekstrak zip di sana.
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
 4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
