@@ -45,6 +45,26 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 </details>
 
 <details>
+<summary><b>Pasang / update keybind saja lewat Antigravity (klik)</b></summary>
+
+Tutup Minecraft, lalu salin teks di bawah ke Antigravity. Hanya tombol (`key_`) yang diubah; grafis, audio, dan setelan lain tetap aman.
+
+```text
+Pasang keybind host Seven Deadly Sins ke Minecraft saya dengan langkah ini, jangan menyentuh mod, config, saves, atau setelan lain:
+1. Cari folder profil Minecraft yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar" di lokasi ini:
+   - Modrinth: %APPDATA%\ModrinthApp\profiles\*
+   - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
+   - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
+   Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
+2. Download https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt ke %TEMP%\sds_keybind.txt.
+3. Cek <Profile>\options.txt. Jika belum ada, berhenti dan minta saya jalankan Minecraft sekali dulu lalu ulangi. Jika sudah ada, salin menjadi <Profile>\options.txt.backup_keybind.
+4. Di <Profile>\options.txt, ganti HANYA baris yang diawali "key_" dengan nilai dari %TEMP%\sds_keybind.txt untuk nama tombol yang sama, dan tambahkan baris "key_" dari file itu yang belum ada. Jangan mengubah baris grafis, audio, bahasa, atau baris lain.
+5. Hapus %TEMP%\sds_keybind.txt lalu laporkan jumlah tombol yang diperbarui dan ditambahkan.
+```
+
+</details>
+
+<details>
 <summary><b>Tombol penting (klik)</b></summary>
 
 | Aksi | Tombol |

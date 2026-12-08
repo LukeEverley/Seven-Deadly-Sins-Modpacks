@@ -23,6 +23,11 @@ Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/ma
 Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian prompt Antigravity "Baru pertama kali main" untuk TLauncher.
 ```
 
+**Pasang / update keybind saja (Modrinth, CurseForge, TLauncher):**
+```text
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian prompt Antigravity "Pasang / update keybind saja".
+```
+
 ---
 
 All Rights Reserved. Mod pihak ketiga tetap milik pembuatnya masing-masing.
