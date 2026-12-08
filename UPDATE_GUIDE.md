@@ -13,7 +13,7 @@
    - **CurseForge:** klik profil, titik tiga, **Open Folder**.
    - **TLauncher:** buka `%APPDATA%\.minecraft` (atau `%APPDATA%\.minecraft\versions\<nama-profil>` kalau opsi folder terpisah aktif).
 3. Di folder `mods`, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu masukkan **Mod utama** yang baru.
-4. Buka **Paket pendukung**: salin folder `config` ke profil (pilih timpa). Mod lain di dalamnya cukup disalin ke `mods` kalau belum punya.
+4. Buka **Paket pendukung**: salin folder `config` ke profil (pilih timpa). Tiga mod kecil di dalamnya cukup disalin ke `mods` kalau belum punya. Kalau game minta mod lain, lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1).
 5. Jalankan game.
 
 Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
