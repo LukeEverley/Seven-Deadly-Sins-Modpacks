@@ -1,9 +1,15 @@
-# Download & Update (Patch v16)
+﻿# Download & Update (Patch v17)
 
 ## 1. Download
 
-### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.52.0/The-Seven-Deadly-Sins-1.21.1-0.52.0.jar)
-### ⬇️ [Paket pendukung](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.52.0/1_Client_And_Server.zip)
+### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/The-Seven-Deadly-Sins-1.21.1-0.53.0.jar)
+### Mod tambahan (6 file, taruh semuanya di `mods`)
+- [Apotheosis-1.21.1-8.9.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/Apotheosis-1.21.1-8.9.0.jar)
+- [apothic_category_compat-2.1.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/apothic_category_compat-2.1.0.jar)
+- [irons_apothic-2.2.8.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_apothic-2.2.8.jar)
+- [irons_jewelry-1.21.1-2.0.2.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_jewelry-1.21.1-2.0.2.jar)
+- [atlas_api-1.21.1-1.2.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/atlas_api-1.21.1-1.2.0.jar)
+- [spartan_weaponry_unofficial-1.2.4-1.21.1.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/spartan_weaponry_unofficial-1.2.4-1.21.1.jar)
 
 ## 2. Pasang
 
@@ -13,7 +19,7 @@
    - **CurseForge:** klik profil, titik tiga, **Open Folder**.
    - **TLauncher:** buka `%APPDATA%\.minecraft` (atau `%APPDATA%\.minecraft\versions\<nama-profil>` kalau opsi folder terpisah aktif).
 3. Di folder `mods`, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu masukkan **Mod utama** yang baru.
-4. Buka **Paket pendukung**: salin folder `config` ke profil (pilih timpa). Tiga mod kecil di dalamnya cukup disalin ke `mods` kalau belum punya. Kalau game minta mod lain, lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1).
+4. Unduh keenam **Mod tambahan** di atas dan salin ke `mods` (lewati yang sudah ada). Config tidak perlu diubah. Kalau game minta mod lain, lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1).
 5. Jalankan game.
 
 Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
@@ -34,12 +40,16 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
-2. Download ke %TEMP%\sds_patch_update\ dua file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.52.0/The-Seven-Deadly-Sins-1.21.1-0.52.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.52.0/1_Client_And_Server.zip
-   lalu ekstrak zip di sana.
-3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga tiga mod pembantu dari zip: travelers_lantern-0.4.11-1.21.1-neoforge.jar, "Craftable Saddle (1.21.1).jar", "Craftable Horse Armors (1.21.1).jar".
-4. Salin dan timpa isi folder config\ dari zip ke <Profile>\config\ dengan struktur subfolder yang sama. Jangan hapus saves\, options.txt, shaderpacks, atau config mod lain.
+2. Download ke %TEMP%\sds_patch_update\ file-file ini:
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/The-Seven-Deadly-Sins-1.21.1-0.53.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/Apotheosis-1.21.1-8.9.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/apothic_category_compat-2.1.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_apothic-2.2.8.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_jewelry-1.21.1-2.0.2.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/atlas_api-1.21.1-1.2.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/spartan_weaponry_unofficial-1.2.4-1.21.1.jar
+3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga keenam mod tambahan di atas ke <Profile>\mods\ (lewati yang sudah ada di situ dengan nama sama).
+4. Jangan mengubah isi config\ (patch ini tidak membawa config).
 5. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
 6. Pasang keybind: download https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt, salin <Profile>\options.txt menjadi options.txt.backup_keybind, lalu di <Profile>\options.txt ganti HANYA baris yang diawali "key_" dengan baris bernama sama dari file itu, dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Jika options.txt belum ada, jalankan game sekali lalu ulangi langkah ini.
 ```
