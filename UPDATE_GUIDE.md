@@ -20,7 +20,7 @@
    - **CurseForge:** klik profil, titik tiga, **Open Folder**.
    - **TLauncher:** buka `%APPDATA%\.minecraft` (atau `%APPDATA%\.minecraft\versions\<nama-profil>` kalau opsi folder terpisah aktif).
 3. Di folder `mods`, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu masukkan **Mod utama** yang baru.
-4. Unduh ketujuh **Mod tambahan** di atas dan salin ke `mods` (lewati yang sudah ada). Config tidak perlu diubah. Kalau game minta mod lain, lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1).
+4. Unduh ketujuh **Mod tambahan** di atas dan salin ke `mods` (lewati yang sudah ada). Config tidak perlu diubah. Kalau game minta mod lain (misalnya Invincible atau mod Epic Fight lain), lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1): impor paketnya, lalu jalankan `SDS-Lengkapi-Mod.bat`.
 5. Jalankan game.
 
 Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
