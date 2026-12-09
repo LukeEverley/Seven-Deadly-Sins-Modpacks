@@ -3,13 +3,14 @@
 ## 1. Download
 
 ### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.54.0/The-Seven-Deadly-Sins-1.21.1-0.54.0.jar)
-### Mod tambahan (6 file, taruh semuanya di `mods`)
+### Mod tambahan (7 file, taruh semuanya di `mods`)
 - [Apotheosis-1.21.1-8.9.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/Apotheosis-1.21.1-8.9.0.jar)
 - [apothic_category_compat-2.1.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/apothic_category_compat-2.1.0.jar)
 - [irons_apothic-2.2.8.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_apothic-2.2.8.jar)
 - [irons_jewelry-1.21.1-2.0.2.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_jewelry-1.21.1-2.0.2.jar)
 - [atlas_api-1.21.1-1.2.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/atlas_api-1.21.1-1.2.0.jar)
 - [spartan_weaponry_unofficial-1.2.4-1.21.1.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/spartan_weaponry_unofficial-1.2.4-1.21.1.jar)
+- [sword_soaring-21.14.2.5-mc1.21.1-neoforge-ef21.17.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.54.0/sword_soaring-21.14.2.5-mc1.21.1-neoforge-ef21.17.jar) (Sword Soaring untuk Epic Fight 21.17, wajib; mod asli oleh P1nero dan Merlin204: https://modrinth.com/mod/epic-fight-sword-soaring)
 
 ## 2. Pasang
 
@@ -19,7 +20,7 @@
    - **CurseForge:** klik profil, titik tiga, **Open Folder**.
    - **TLauncher:** buka `%APPDATA%\.minecraft` (atau `%APPDATA%\.minecraft\versions\<nama-profil>` kalau opsi folder terpisah aktif).
 3. Di folder `mods`, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu masukkan **Mod utama** yang baru.
-4. Unduh keenam **Mod tambahan** di atas dan salin ke `mods` (lewati yang sudah ada). Config tidak perlu diubah. Kalau game minta mod lain, lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1).
+4. Unduh ketujuh **Mod tambahan** di atas dan salin ke `mods` (lewati yang sudah ada). Config tidak perlu diubah. Kalau game minta mod lain, lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1).
 5. Jalankan game.
 
 Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
@@ -48,7 +49,8 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_jewelry-1.21.1-2.0.2.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/atlas_api-1.21.1-1.2.0.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/spartan_weaponry_unofficial-1.2.4-1.21.1.jar
-3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga keenam mod tambahan di atas ke <Profile>\mods\ (lewati yang sudah ada di situ dengan nama sama).
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.54.0/sword_soaring-21.14.2.5-mc1.21.1-neoforge-ef21.17.jar
+3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga ketujuh mod tambahan di atas ke <Profile>\mods\ (lewati yang sudah ada di situ dengan nama sama).
 4. Jangan mengubah isi config\ (patch ini tidak membawa config).
 5. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
 6. Pasang keybind: download https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt, salin <Profile>\options.txt menjadi options.txt.backup_keybind, lalu di <Profile>\options.txt ganti HANYA baris yang diawali "key_" dengan baris bernama sama dari file itu, dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Jika options.txt belum ada, jalankan game sekali lalu ulangi langkah ini.
