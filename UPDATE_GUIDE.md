@@ -1,8 +1,8 @@
-# Download & Update (Patch v19)
+# Download & Update (Patch v20)
 
 ## 1. Download
 
-### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.55.0/The-Seven-Deadly-Sins-1.21.1-0.55.0.jar)
+### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.56.0/The-Seven-Deadly-Sins-1.21.1-0.56.0.jar)
 ### Mod tambahan (7 file, taruh semuanya di `mods`)
 - [Apotheosis-1.21.1-8.9.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/Apotheosis-1.21.1-8.9.0.jar)
 - [apothic_category_compat-2.1.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/apothic_category_compat-2.1.0.jar)
@@ -42,7 +42,7 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
 2. Download ke %TEMP%\sds_patch_update\ file-file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.55.0/The-Seven-Deadly-Sins-1.21.1-0.55.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.56.0/The-Seven-Deadly-Sins-1.21.1-0.56.0.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/Apotheosis-1.21.1-8.9.0.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/apothic_category_compat-2.1.0.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_apothic-2.2.8.jar
